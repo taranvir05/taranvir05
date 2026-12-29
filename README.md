@@ -40,6 +40,14 @@ Artificial Intelligence | Machine Learning | Software Engineering | Computer Vis
 ---
 ### 📫 Connect With Me
 
-- **LinkedIn:** [https://www.linkedin.com/in/taranvir-kaur-060a90253/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BWVcoMqZHRPOoRbR8zgKkJA%3D%3D]
-- **Email:** [taranvirkaur268@gmail.com]
-- **GitHub:** [https://github.com/taranvir05/taranvir05]
+<p align="left">
+  <a href="https://www.linkedin.com/in/taranvir-kaur-060a90253/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:taranvirkaur268@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/taranvir05">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
